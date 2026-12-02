@@ -1,7 +1,7 @@
 Ace Combat 6 - HD Texture Pack
 https://ostrichmods.com
-v1.0.0
-Nov 29 2026
+v1.0.1
+Dec 1 2026
 
 #Changelog
 
@@ -15,3 +15,10 @@ Nov 29 2026
 - Menu Glyphs & Fonts
 - Xinput and Dualshock button prompts 
 
+##[1.0.1]
+###Added
+- Briefing boot logos
+###Changed
+- Mission 13 dialog font, fixed outline
+- F-22 HUD icon, fixed clipping
+- Fixed incorrect LB/RB xinput prompts 
