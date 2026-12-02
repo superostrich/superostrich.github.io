@@ -5,6 +5,14 @@ Dec 1 2026
 
 #Changelog
 
+##[1.0.1] 12/1/26
+###Added
+- Briefing boot logos
+###Changed
+- Mission 13 dialog font, fixed outline
+- F-22 HUD icon, fixed clipping
+- Fixed incorrect LB/RB xinput prompts 
+
 ##[1.0.0] 11/29/26
 ###Initial Release Features
 - HUD Symbology
@@ -14,11 +22,3 @@ Dec 1 2026
 - Title Screens
 - Menu Glyphs & Fonts
 - Xinput and Dualshock button prompts 
-
-##[1.0.1]
-###Added
-- Briefing boot logos
-###Changed
-- Mission 13 dialog font, fixed outline
-- F-22 HUD icon, fixed clipping
-- Fixed incorrect LB/RB xinput prompts 
