@@ -1,13 +1,17 @@
 Ace Combat 6 - HD Texture Pack
 https://ostrichmods.com
-v1.0.2
+v1.0.3
 Dec 5 2026
 
 #Changelog
 
+##[1.0.3] 12/5/2026
+###Added
+- Gallery cutscene 2, added missing font atlases
+
 ##[1.0.2] 12/5/2026
 ###Added
-- Cutscene Subtitles
+- Gallery & Mid-mission cutscene subtitles
 - Assault Records, shoulder boards & flags
 ###Changed
 - HUD D-Pad input prompt, adjusted fill borders
