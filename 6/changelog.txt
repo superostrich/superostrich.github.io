@@ -1,9 +1,16 @@
 Ace Combat 6 - HD Texture Pack
 https://ostrichmods.com
-v1.0.1
-Dec 1 2026
+v1.0.2
+Dec 5 2026
 
 #Changelog
+
+##[1.0.2] 12/5/2026
+###Added
+- Cutscene Subtitles
+- Assault Records, shoulder boards & flags
+###Changed
+- HUD D-Pad input prompt, adjusted fill borders
 
 ##[1.0.1] 12/1/26
 ###Added
@@ -15,10 +22,10 @@ Dec 1 2026
 
 ##[1.0.0] 11/29/26
 ###Initial Release Features
-- HUD Symbology
-- HUD & Menu Font (ACES06)
-- HUD Aircraft & Weapon Status Icons
-- Mission Dialog Fonts
-- Title Screens
-- Menu Glyphs & Fonts
+- HUD symbology
+- HUD & menu font (ACES06)
+- HUD aircraft & weapon status icons
+- Mission dialog fonts
+- Title screens
+- Menu glyphs & fonts
 - Xinput and Dualshock button prompts 
