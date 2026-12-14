@@ -1,9 +1,17 @@
 Ace Combat X - HD Texture Pack
 https://ostrichmods.com
-v2.0.8
-April 7 2026
+v2.0.9
+Dec 13 2026
 
 #Changelog
+
+##[2.0.9] 4/7/2026
+###Added
+- Xinput prompts for PSP system load/save screens
+###Changed
+- PSP font replacement re-hashed for PPSSPP 2.0
+###Removed
+- PPSSPP PSG font replacements 
 
 ##[2.0.8] 4/7/2026
 ###Added
