@@ -1,9 +1,15 @@
 Ace Combat X2 Joint Assault - HD Texture Pack
 https://ostrichmods.com 
-v1.12.2
-April 8 2026
+v1.12.3
+Dec 14 2026
 
 #Changelog
+
+##[1.12.3] 12/14/2026
+###Changed
+- PSP font replacement re-hashed for PPSSPP 2.0
+###Removed
+- PPSSPP PSG font replacements 
 
 ##[1.12.2] 4/8/2026
 ###Added
